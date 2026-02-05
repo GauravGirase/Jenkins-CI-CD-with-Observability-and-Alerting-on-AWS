@@ -1,0 +1,11 @@
+groups:
+- name: test-alerts
+  rules:
+  - alert: SlackTestAlert
+    expr: vector(1)
+    for: 10s
+    labels:
+      severity: warning
+    annotations:
+      summary: "🚨 Test Slack alert"
+      description: "If you see this in Slack, Alertmanager is working"
